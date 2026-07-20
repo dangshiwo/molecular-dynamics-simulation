@@ -1,0 +1,6 @@
+Steady average O count: 1512
+Friction shear stress: 31.3469338852 MPa
+Steady average flow vs:         62.532836 m/s
+tau:                            0.76056249 MPa
+lambda:                         12162.61 Pa*s/m
+Slip length:                    70.297412 nm

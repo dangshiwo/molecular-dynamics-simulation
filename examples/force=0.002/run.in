@@ -1,0 +1,19 @@
+potential ../../potentials/nep/nep89_20250409/nep89_20250409.txt
+
+velocity 300
+time_step 0.5
+
+# Driven water flow between two fixed carbon layers.
+# Carbon atoms are group 1 in grouping method 0.
+fix 0 1
+ensemble nvt_ber 300 300 100
+run 5000
+
+# Apply a constant +z force to oxygen atoms currently in 0 <= z < 105 A.
+# Force is in eV/A.
+ensemble nvt_ber 300 300 100
+fix 0 1
+add_z_region_force O 0.0 105.0 0.002
+# The post-processing script only needs positions and velocities.
+dump_xyz -1 -1 100 water_flow.xyz velocity
+run 600000

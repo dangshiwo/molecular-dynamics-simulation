@@ -1,0 +1,96 @@
+Friction-coefficient slip analysis
+==================================
+
+Slip definition: ls = mu / lambda, lambda = tau / vs
+Stress model: tau = tau0 * asinh(vs / v0)
+vz(y) is only used as a plug-flow diagnostic.
+
+actual_total_frames_read = 6000
+expected_frames_from_run_in = 6000
+frame_interval_fs = 50
+frame_interval_ps = 0.05
+production_time_ps_from_frames = 300
+force_element = O
+force_region_min_A = 0
+force_region_max_A = 105
+force_eV_per_A = 0.001
+avg_oxygen_count_z_region_all_frames = 1512
+avg_oxygen_count_z_region_steady_frames = 1512
+lower_wall_y_A = 4.2
+upper_wall_y_A = 20.8
+
+Steady-state detection from <vz>(t):
+smooth_window_frames = 100
+steady_tail_fraction = 0.1
+steady_tail_frames = 600
+steady_tolerance_fraction = 0.02
+steady_required_fraction = 0.95
+minimum_steady_fraction = 0.1
+steady_detection_failed = 1
+v_ref_m_per_s = 16.200975549
+steady_band_low_m_per_s = 15.876956038
+steady_band_high_m_per_s = 16.52499506
+band_fraction_after_start = 0.07
+steady_start_frame = 2001
+discarded_equilibration_frames = 2000
+discarded_equilibration_time_ps = 100
+effective_steady_state_frames = 4000
+effective_steady_state_time_ps = 200
+
+Friction-slip result:
+target_tau0_Pa = 688000
+target_tau0_MPa = 0.688
+target_v0_m_per_s = 46.5
+mu_Pa_s = 0.000855
+mu_mPa_s = 0.855
+vs_A_per_fs = 0.000181523968221
+vs_m_per_s = 18.1523968221
+vs_oxygen_check_A_per_fs = 0.000181274420912
+vs_oxygen_check_m_per_s = 18.1274420912
+tau_Pa = 262185.212029
+tau_MPa = 0.262185212029
+lambda_Pa_s_per_m = 14443.5588643
+slip_length_m = 5.91959369592e-08
+slip_length_nm = 59.1959369592
+slip_length_A = 591.959369592
+average_temperature_K = 299.834287161
+
+Average water molecules per bin:
+bin_index y_center_A avg_water_molecules
+1 4.7 132.446
+2 5.7 44.69525
+3 6.7 67.7235
+4 7.7 103.66975
+5 8.7 55.45925
+6 9.7 83.817
+7 10.7 84.76325
+8 11.7 64.83875
+9 12.7 86.038
+10 13.7 77.38075
+11 14.7 67.20125
+12 15.7 93.47575
+13 16.7 66.64225
+14 17.7 67.10075
+15 18.7 113.3715
+16 19.7 42.23375
+17 20.5 27.0065
+
+Steady velocity profile for plug-flow diagnosis:
+bin_index y_center_A vz_water_m_per_s vz_oxygen_m_per_s avg_water_molecules
+1 4.7 6.46683075174 6.4318414467 132.446
+2 5.7 10.252865288 9.96146791885 44.69525
+3 6.7 15.6055265637 15.7783572652 67.7235
+4 7.7 17.734972513 17.7366461383 103.66975
+5 8.7 20.3948721918 20.5676477504 55.45925
+6 9.7 22.8928800834 22.8064407131 83.817
+7 10.7 23.4528653847 23.5830672874 84.76325
+8 11.7 24.3690740714 24.2094081857 64.83875
+9 12.7 24.0411644063 23.9430224407 86.038
+10 13.7 24.4722180034 24.2781972487 77.38075
+11 14.7 22.60797533 22.4524280017 67.20125
+12 15.7 22.249464431 22.3897732941 93.47575
+13 16.7 19.1520837639 19.1051803848 66.64225
+14 17.7 17.720088287 17.5319108803 67.10075
+15 18.7 15.1402457218 14.9246456164 113.3715
+16 19.7 9.94899286861 10.5671163406 42.23375
+17 20.5 7.96972670209 7.83800430452 27.0065
